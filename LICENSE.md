@@ -6,7 +6,7 @@ Utilizei a **Licença MIT**, que é a mais comum para projetos open-source: ela 
 ```markdown
 MIT License
 
-Copyright (c) 2024 [Seu Nome ou Nome do Projeto]
+Copyright (c) 2024 XMatheusCoelhoX
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
